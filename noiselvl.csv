@@ -1,0 +1,43 @@
+Type of the noise,Loudness level (%),Days
+Neighbors in the building,70,Wednesday
+Neighbors in the building,90,Friday
+Neighbors in the building,30,Saturday
+Neighbors in the building,0,Sunday
+Neighbors in the building,0,Monday
+Neighbors in the building,0,Tuesday
+Neighbors in the building,80,Thursday
+Club / music,0,Sunday
+Club / music,0,Monday
+Club / music,0,Tuesday
+Club / music,0,Wednesday
+Club / music,90,Thursday
+Club / music,80,Friday
+Club / music,70,Saturday
+Vacuum / cleaning noise,0,Sunday
+Vacuum / cleaning noise,0,Monday
+Vacuum / cleaning noise,10,Tuesday
+Vacuum / cleaning noise,10,Wednesday
+Vacuum / cleaning noise,10,Thursday
+Vacuum / cleaning noise,30,Friday
+Vacuum / cleaning noise,30,Saturday
+Festival / music,40,Sunday
+Festival / music,0,Monday
+Festival / music,0,Tuesday
+Festival / music,0,Wednesday
+Festival / music,0,Thursday
+Festival / music,0,Friday
+Festival / music,70,Saturday
+Roommate / her friends,40,Sunday
+Roommate / her friends,30,Monday
+Roommate / her friends,50,Tuesday
+Roommate / her friends,70,Wednesday
+Roommate / her friends,60,Thursday
+Roommate / her friends,80,Friday
+Roommate / her friends,60,Saturday
+Heater / rain / birds,50,Sunday
+Heater / rain / birds,10,Monday
+Heater / rain / birds,5,Tuesday
+Heater / rain / birds,20,Wednesday
+Heater / rain / birds,40,Thursday
+Heater / rain / birds,60,Friday
+Heater / rain / birds,70,Saturday
